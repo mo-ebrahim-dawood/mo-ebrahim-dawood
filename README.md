@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://mo-dawood.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Visit my portfolio"/></a>
-  <a href="https://www.linkedin.com/in/mohmed-dawood-374455352"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/mohamed-ebrahim-dawood"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"/></a>
 </p>
 
 ## About Me
@@ -56,4 +56,4 @@ Web-based lead capture automation integrating n8n, Google Sheets, Gmail notifica
 
 ## Connect
 
-[Portfolio](https://mo-dawood.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohmed-dawood-374455352)
+[Portfolio](https://mo-dawood.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-ebrahim-dawood)
